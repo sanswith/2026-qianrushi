@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">drawLine Mobile</string>
+    <string name="app_description">TCP-first eddy-current acquisition and CSV review for Android tablets.</string>
+</resources>

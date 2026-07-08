@@ -1,0 +1,51 @@
+{
+  "version": 4,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 16,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "qt-mingw-base",
+      "hidden": true,
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_PREFIX_PATH": "D:/tools/QT/6.11.0/mingw_64",
+        "CMAKE_MAKE_PROGRAM": "D:/tools/QT/Tools/Ninja/ninja.exe",
+        "CMAKE_C_COMPILER": "D:/tools/QT/Tools/mingw1310_64/bin/gcc.exe",
+        "CMAKE_CXX_COMPILER": "D:/tools/QT/Tools/mingw1310_64/bin/g++.exe",
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
+      }
+    },
+    {
+      "name": "qt-mingw-debug",
+      "displayName": "Qt MinGW Debug",
+      "description": "Configures the project with Qt 6.11.0, MinGW 13.1, and Ninja.",
+      "inherits": "qt-mingw-base",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug"
+      }
+    },
+    {
+      "name": "qt-mingw-release",
+      "displayName": "Qt MinGW Release",
+      "description": "Configures the project with Qt 6.11.0, MinGW 13.1, and Ninja.",
+      "inherits": "qt-mingw-base",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "build-qt-mingw-debug",
+      "configurePreset": "qt-mingw-debug"
+    },
+    {
+      "name": "build-qt-mingw-release",
+      "configurePreset": "qt-mingw-release"
+    }
+  ]
+}

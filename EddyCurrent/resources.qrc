@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icons/applog.jpg</file>
+        <file>icons/applog.ico</file>
+    </qresource>
+</RCC>

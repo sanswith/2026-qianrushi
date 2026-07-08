@@ -1,0 +1,25 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Generic build outputs
+build/
+dist/
+Output/
+OBJ/
+*.log
+*.tmp
+*.cache
+
+# Qt / CMake local files
+*.user
+*.autosave
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+
+# IDE settings
+.vscode/
+.qtcreator/
+.trae/
+.codex/
